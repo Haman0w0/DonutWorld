@@ -1,0 +1,64 @@
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8">
+		<title>重複</title>
+		<link href="../CSS/Main.css" rel="stylesheet" type="text/css">
+		<script src="./js/main.js"></script>
+		<script src="./js/rep.js"></script>
+		<style>
+			canvas {
+				display:block;
+				margin:0 auto;
+			}
+		</style>
+	</head>
+	<body>
+		<h1>運算思維期末作業</h1>
+		<div class="menudiv">
+			<ul id="menu">
+				<li><a href="../index.html">首頁</a></li>
+				<li><a href="#">九種構成</a>
+					<ul>
+						<li><a href="./repetition.html">重複</a></li>
+						<li><a href="./approximation.html">近似</a></li>
+						<li><a href="./gradual_change.html">漸變</a></li>
+						<li><a href="./emission.html">發射</a></li>
+						<li><a href="./specificity.html">特異</a></li>
+						<li><a href="./density.html">疏密</a></li>
+						<li><a href="./texture.html">肌理</a></li>
+						<li><a href="./division.html">分割</a></li>
+						<li><a href="./space.html">空間</a></li>
+					</ul>
+				</li>
+				<li><a href="#">團隊人員</a>
+					<ul>
+						<li><a href="../team/CommunicationDesign.html">傳藝系</a></li>
+						<li><a href="../team/InformationEngineering.html">資工系</a></li>
+					</ul>
+				</li>
+				<li><a href="../about.html">關於網頁</a></li>
+			</ul>
+		</div>
+		<h3>重複</h3>
+		<canvas id="myCanvas" width="200" height="200"></canvas>
+		<script>
+			window.onresize = function () {
+				var c = document.getElementById("myCanvas");
+				c.width = (Math.floor(window.innerWidth/x_size)-1)*x_size;
+				c.height = c.width;
+				rep();
+			}
+			window.onload = function () {
+				var c = document.getElementById("myCanvas");
+				c.width = (Math.floor(window.innerWidth/x_size)-1)*x_size;
+				c.height = c.width;
+				rep();
+			}
+			window.onclick=function(){
+				rep();
+			}
+			//setInterval("rep()","100"); //每幾毫秒執行myDraw()  (函式,間隔幾毫秒)
+		</script>
+	</body>
+</html>

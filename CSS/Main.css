@@ -1,0 +1,82 @@
+@charset "utf-8";
+body h1,h3{
+	text-align: center;
+	color: #000000;
+	font-size: 36px;
+}
+
+body h3{
+	top: -20px;
+}
+
+.menudiv{
+  text-align: center;
+}
+.menudiv ul{
+  display: inline-block;
+}
+#menu li {
+  display: table;
+  margin: auto auto;
+  border: solid 1px #ccc;
+}
+#menu > li {
+  display: inline-block;
+  float: left;
+}
+#menu a {
+  color: white;
+  line-height: 40px;
+  text-decoration: none;
+  display: block;
+  background-color: #fff;
+  padding: 0 30px;
+  background: Black;
+}
+#menu ul {
+  display: none;
+}
+#menu li:hover > ul {
+  display: block;
+}
+#menu a:hover {
+  background: #ef5c28;
+  color: #fff;
+}
+#menu li:hover > a {
+  background: #ef5c28;
+  color: #fff;
+}
+#menu li {
+  position: relative;
+}
+#menu ul {
+  position: absolute;
+  z-index: 99;
+  top: 90%;
+  left: -10%;
+  width: 150px;
+}
+#menu ul ul {
+  z-index: 999;
+  top: 50%;
+  left: 60%;
+}
+#menu a {
+  padding: 0 20px 0 20px;
+}
+#menu ul {
+  width: 160px;
+}
+body {
+	background-image: url(../image/donat13p.png);
+	background-attachment: fixed;
+	background-repeat: repeat;
+}
+
+#title{
+	height: 70px;
+	width: 320px;
+	background-color: #FFFFFF;
+	border: solid 3px #ccc;
+}
