@@ -1,8 +1,8 @@
 var x_size=200;
 var y_size=200;
 
-var imgarr=['../image/donat1.png','../image/donat2.png','../image/donat3.png','../image/donat4.png','../image/donat5.png','../image/donat6.png','../image/donat7.png','../image/donat8.png','../image/donat9.png','../image/donat10.png','../image/donat11.png','../image/donat12.png','../image/donat13.png','../image/donat14.png','../image/donat15.png','../image/donat16.png','../image/donat17.png','../image/donat18.png','../image/donat19.png','../image/donat20.png'];
-var imgarr2=['./image/donat1.png','./image/donat2.png','./image/donat3.png','./image/donat4.png','./image/donat5.png','./image/donat6.png','./image/donat7.png','./image/donat8.png','./image/donat9.png','./image/donat10.png','./image/donat11.png','./image/donat12.png','./image/donat13p.png','./image/donat14.png','./image/donat15.png','./image/donat16.png','./image/donat17.png','./image/donat18.png','./image/donat19.png','./image/donat20.png'];
+var imgarr=['../image/donat1.webp','../image/donat2.webp','../image/donat3.webp','../image/donat4.webp','../image/donat5.webp','../image/donat6.webp','../image/donat7.webp','../image/donat8.webp','../image/donat9.webp','../image/donat10.webp','../image/donat11.webp','../image/donat12.webp','../image/donat13.webp','../image/donat14.webp','../image/donat15.webp','../image/donat16.webp','../image/donat17.webp','../image/donat18.webp','../image/donat19.webp','../image/donat20.webp'];
+var imgarr2=['./image/donat1.webp','./image/donat2.webp','./image/donat3.webp','./image/donat4.webp','./image/donat5.webp','./image/donat6.webp','./image/donat7.webp','./image/donat8.webp','./image/donat9.webp','./image/donat10.webp','./image/donat11.webp','./image/donat12.webp','./image/donat13p.webp','./image/donat14.webp','./image/donat15.webp','./image/donat16.webp','./image/donat17.webp','./image/donat18.webp','./image/donat19.webp','./image/donat20.webp'];
 
 window.onresize = function(){
 	randomInt();
